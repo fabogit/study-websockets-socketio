@@ -1,4 +1,4 @@
-# study-websockets-socketio
+# websockets-socketio
 
 > A comprehensive real-time communication laboratory deconstructing RFC 6455 native WebSockets, Socket.io event-driven protocol abstractions, and a multi-tenant Slack clone.
 
@@ -8,12 +8,12 @@
 
 ## 📌 Architecture & Overview
 
-`web-socket` is an architectural reference laboratory exploring full-duplex bi-directional communication across web browsers and Node.js runtimes. It contrasts the low-level native WebSocket protocol (RFC 6455) with higher-level event abstraction engines (Socket.io v4).
+`websockets-socketio` is an architectural reference laboratory exploring full-duplex bi-directional communication across web browsers and Node.js runtimes. It contrasts the low-level native WebSocket protocol (RFC 6455) with higher-level event abstraction engines (Socket.io v4).
 
 The repository is partitioned into 4 progressive milestones culminating in an enterprise Slack multi-tenant messaging architecture:
 
 ```
-web-socket/
+websockets-socketio/
 ├── 01_native-ws                   # RFC 6455 Primitives: Handshakes, TCP frame exchanges & raw ws client
 ├── 02_socket.IO                   # Socket.io Abstractions: Engine.IO polling fallback, heartbeats & events
 ├── 03_chat                        # Chat Infrastructure: Room join/leave semantics & broadcast routing
